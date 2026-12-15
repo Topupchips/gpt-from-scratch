@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout</title>
+  <style>
+    :root { color-scheme: light; }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #16181d;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 22px;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 40px 24px 48px;
+    }
+
+    h1 {
+      margin: 0 0 28px;
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .cart {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid #e8e8ea;
+    }
+
+    .cart li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0;
+      border-bottom: 1px solid #e8e8ea;
+    }
+
+    .cart .price {
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .total {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 26px;
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .total .price {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .checkout {
+      display: block;
+      width: 100%;
+      margin-top: 40px;
+      padding: 26px 20px;
+      border: 0;
+      border-radius: 14px;
+      background: #9499a6;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .checkout:active {
+      background: #858a97;
+    }
+
+    @media (max-width: 380px) {
+      main { padding: 28px 18px 36px; }
+      h1 { font-size: 1.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Your cart</h1>
+
+    <ul class="cart">
+      <li><span class="name">Hoodie</span><span class="price">$48</span></li>
+      <li><span class="name">Cap</span><span class="price">$22</span></li>
+    </ul>
+
+    <div class="total"><span>Total</span><span class="price">$70</span></div>
+
+    <button type="button" class="checkout">Checkout</button>
+  </main>
+</body>
+</html>
